@@ -1,0 +1,18 @@
+{
+  "name": "Street Cricket Scorer",
+  "short_name": "Gully Scores",
+  "description": "The fastest, easiest real-time cricket scoring app for street matches.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B0F19",
+  "theme_color": "#22C55E",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/next.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
